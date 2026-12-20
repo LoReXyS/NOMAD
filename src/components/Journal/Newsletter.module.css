@@ -1,0 +1,14 @@
+.newsletter { display:grid; grid-template-columns:1fr 1fr; align-items:end; gap:60px; margin:76px 0 20px; padding:48px; border-radius:24px; background:var(--text); color:var(--page-bg); }
+.eyebrow { margin-bottom:12px; color:var(--accent-soft); font-size:10px; font-weight:800; letter-spacing:1.8px; text-transform:uppercase; }
+.newsletter h2 { font-family:'Playfair Display',Georgia,serif; font-size:44px; line-height:1; }
+.newsletter div>p:last-child { max-width:470px; margin-top:12px; opacity:.72; font-size:13px; }
+.inputRow { display:flex; border-bottom:1px solid rgba(255,255,255,.55); }
+.inputRow input { min-width:0; flex:1; height:48px; border:0; background:transparent; color:inherit; outline:none; }
+.inputRow input::placeholder { color:inherit; opacity:.55; }
+.inputRow button { padding:0 2px 0 16px; color:inherit; font-size:13px; font-weight:800; }
+.inputRow button span { margin-left:8px; }
+.success,.error { margin-top:10px; font-size:12px; }
+.success { color:#b9d2a8; }
+.error { color:#f2aaa3; }
+.srOnly { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); }
+@media (max-width:800px){ .newsletter{grid-template-columns:1fr;gap:30px;padding:36px 28px}.newsletter h2{font-size:38px} }

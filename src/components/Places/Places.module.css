@@ -1,0 +1,267 @@
+.section {
+  padding: 64px 0 48px;
+}
+
+@media (max-width: 900px) {
+  .section {
+    padding: 48px 0 40px;
+  }
+
+  .mainList {
+    flex-direction: column;
+  }
+
+  .first {
+    width: 100%;
+    height: clamp(390px, 60vw, 460px);
+  }
+
+  .second {
+    gap: 16px;
+  }
+
+  .secondItem {
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e8e3df;
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .title {
+    font-size: 28px;
+    line-height: 34px;
+  }
+
+  .description {
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  .first {
+    height: 420px;
+  }
+
+  .firstItem {
+    padding: 24px 20px;
+  }
+
+  .firstTitle {
+    font-size: 28px;
+    line-height: 34px;
+  }
+
+  .secondItem {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .span {
+    min-width: 0;
+  }
+
+  .img {
+    width: 68px;
+    height: 68px;
+    margin-right: 8px;
+  }
+
+  .descriptionOfTitle {
+    font-size: 13px;
+  }
+
+  .min {
+    flex-shrink: 0;
+  }
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 10px;
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.title {
+  color: var(--text);
+  font-family: 'Playfair Display';
+  font-size: clamp(30px, 3.4vw, 38px);
+  font-weight: 600;
+  line-height: 48px;
+  margin: 0;
+}
+
+.link {
+  color: var(--text);
+  font-family: 'Inter';
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 17px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.description {
+  color: var(--muted);
+  font-family: 'Inter';
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: left;
+  margin: 8px 0 12px;
+  max-width: 460px;
+}
+.mainList {
+  display: flex;
+  gap: 24px;
+}
+.first {
+  /* Фрейм 52 */
+  flex: 1 1 58%;
+  min-width: 0;
+  height: clamp(390px, 35vw, 440px);
+  background-image: url(./imgs/bg.png);
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.firstItem {
+  display: flex;
+  flex-direction: column;
+
+  margin: 0 auto;
+  padding: clamp(24px, 4vw, 38px);
+}
+.firstDiscription {
+  color: rgba(241, 218, 202, 1);
+
+  font-family: 'Inter';
+  font-style: Semi Bold;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 15px;
+  letter-spacing: 1.2px;
+  text-align: left;
+  text-transform: uppercase;
+}
+.firstTitle {
+  color: rgba(251, 247, 240, 1);
+
+  font-family: 'Playfair Display';
+  font-style: SemiBold;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 38px;
+  letter-spacing: 0px;
+  text-align: left;
+}
+.firstTxt {
+  color: rgba(234, 226, 212, 1);
+
+  font-family: 'Inter';
+  font-style: Regular;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0px;
+  text-align: left;
+}
+.firstInfo {
+  color: rgba(201, 192, 176, 1);
+
+  font-family: 'Inter';
+  font-style: Regular;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 15px;
+  letter-spacing: 0px;
+  text-align: left;
+}
+.descriptionSpan {
+  color: rgba(169, 80, 47, 1);
+
+  font-family: 'Inter';
+  font-style: Semi Bold;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 15px;
+  letter-spacing: 0.96px;
+  text-align: left;
+  text-transform: uppercase;
+}
+.titleSpan {
+  color: var(--text);
+
+  font-family: 'Playfair Display';
+  font-style: SemiBold;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 24px;
+  letter-spacing: 0px;
+  text-align: left;
+}
+.descriptionOfTitle {
+  color: var(--muted);
+
+  font-family: 'Inter';
+  font-style: Regular;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0px;
+  text-align: left;
+}
+.min {
+  color: var(--muted);
+
+  font-family: 'Inter';
+  font-style: Regular;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 15px;
+  letter-spacing: 0px;
+  text-align: left;
+}
+.img {
+  /* Фрейм 58 */
+  width: 76px;
+  height: 76px;
+  border-radius: 12px;
+  margin-right: 10px;
+}
+.second {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1 1 42%;
+  min-width: 0;
+}
+.secondItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.spanItem {
+  display: flex;
+  flex-direction: column;
+}
+.span {
+  display: flex;
+}

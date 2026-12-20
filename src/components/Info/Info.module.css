@@ -1,0 +1,62 @@
+.info {
+  padding: 60px 0 40px;
+}
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+.item {
+  /* Фрейм 108 */
+  width: 300px;
+  height: 86px;
+  /* Автолейаут */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 6px;
+}
+.title {
+  color: var(--text);
+
+  font-family: 'Playfair Display';
+  font-style: SemiBold;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 40px;
+  letter-spacing: 0px;
+  text-align: left;
+}
+.paragraph {
+  color: var(--muted);
+
+  font-family: 'Inter';
+  font-style: Regular;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0px;
+  text-align: left;
+}
+
+@media (max-width: 768px) {
+  .item {
+    width: calc(50% - 12px);
+  }
+}
+
+@media (max-width: 480px) {
+  .info {
+    padding: 40px 0 24px;
+  }
+
+  .list {
+    flex-direction: column;
+  }
+
+  .item {
+    width: 100%;
+    height: auto;
+  }
+}

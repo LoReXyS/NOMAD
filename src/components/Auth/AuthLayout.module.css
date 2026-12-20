@@ -1,0 +1,18 @@
+.page { min-height: 100vh; display:grid; grid-template-columns:minmax(380px,46%) 1fr; background:var(--page-bg); }
+.visual { position:relative; min-height:100vh; overflow:hidden; background:#2b241d; }
+.visual img { width:100%; height:100%; object-fit:cover; }
+.overlay { position:absolute; inset:0; background:linear-gradient(180deg,rgba(20,14,10,.08),rgba(20,14,10,.62)); }
+.brand { position:absolute; top:32px; left:38px; display:flex; align-items:center; gap:9px; color:white; font-family:'Playfair Display',Georgia,serif; font-size:20px; font-weight:700; letter-spacing:2.5px; }
+.story { position:absolute; left:38px; right:38px; bottom:38px; color:white; }
+.story p { margin-bottom:8px; font-size:12px; font-weight:700; letter-spacing:1.8px; text-transform:uppercase; }
+.story h2 { max-width:470px; font-family:'Playfair Display',Georgia,serif; font-size:clamp(38px,4vw,58px); line-height:1; font-weight:600; }
+.formSide { display:grid; place-items:center; padding:56px clamp(28px,7vw,110px); }
+.formWrap { width:min(100%,480px); }
+.eyebrow { margin-bottom:10px; color:var(--accent); font-size:11px; font-weight:800; letter-spacing:1.8px; text-transform:uppercase; }
+.formWrap h1 { margin-bottom:10px; font-family:'Playfair Display',Georgia,serif; font-size:clamp(38px,4vw,52px); line-height:1.05; }
+.description { max-width:430px; margin-bottom:30px; color:var(--muted); font-size:14px; }
+.formWrap { animation:nomad-fade-up .65s .08s cubic-bezier(.2,.75,.25,1) both; }
+.visual img { filter:saturate(.92) contrast(1.02); }
+@media (max-width:700px){ .visual img{filter:none} }
+@media (max-width:900px){ .page{grid-template-columns:38% 62%}.formSide{padding:48px 34px}.brand{left:24px}.story{left:24px;right:24px}.story h2{font-size:36px} }
+@media (max-width:700px){ .page{display:block}.visual{min-height:230px}.visual img{height:230px}.brand{top:20px;left:20px}.story{left:20px;right:20px;bottom:18px}.story p{display:none}.story h2{font-size:30px}.formSide{min-height:calc(100vh - 230px);padding:38px 20px 50px}.formWrap h1{font-size:38px} }

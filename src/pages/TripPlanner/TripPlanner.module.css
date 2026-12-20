@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+.page{--ink:#191813;--muted:#77756e;--line:#e5e1d8;--paper:#faf8f3;--accent:#a65332;color:var(--ink);background:var(--paper);min-height:100vh;padding:0 3.35% 42px;font-family:'DM Sans',Arial,sans-serif;font-size:13px}
+.page *{box-sizing:border-box}
+.tripBar{min-height:86px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid var(--line)}
+.eyebrow{display:block;color:var(--accent);font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1.15px;margin-bottom:6px}
+.tripBar small{color:var(--muted);font-size:11px}
+.tripBar h1{font:600 27px/1.2 'Playfair Display',Georgia,serif;margin:5px 0 0;letter-spacing:-.5px}
+.actions{display:flex;align-items:center;gap:9px}
+.actions button{border:1px solid var(--line);background:#fff;border-radius:24px;padding:10px 16px;color:var(--ink);font:500 11px 'DM Sans',sans-serif;cursor:pointer;transition:.2s}
+.actions button:hover{border-color:#a9a397;background:#f2efe7}
+.actions .darkButton{background:var(--ink);color:white;border-color:var(--ink);padding-inline:20px}
+.actions .darkButton:hover{background:#39372f}
+.layout{display:grid;grid-template-columns:212px minmax(440px,1fr) 254px;gap:18px;align-items:start;padding-top:18px}
+.toast{position:fixed;z-index:5;top:20px;right:20px;background:var(--ink);color:white;border-radius:8px;padding:11px 16px;box-shadow:0 5px 20px #0002}
+@media(min-width:1500px){.page{padding-inline:max(3.35%,calc((100% - 1440px)/2))}.layout{grid-template-columns:260px minmax(500px,1fr) 300px;gap:24px}}
+@media(max-width:1050px){.layout{grid-template-columns:190px minmax(0,1fr)}.tripBar{align-items:flex-start;padding:17px 0}}
+@media(max-width:700px){.page{padding:0 14px 28px}.tripBar{display:block;padding:17px 0}.tripBar h1{font-size:24px}.actions{margin-top:13px;flex-wrap:wrap}.actions button{padding:9px 12px}.layout{display:flex;flex-direction:column;gap:15px;padding-top:14px}}
+@media print{.page{background:white;padding:0}.actions{display:none!important}.layout{grid-template-columns:190px 1fr}}

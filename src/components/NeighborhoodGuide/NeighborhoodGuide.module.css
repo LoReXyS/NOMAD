@@ -1,0 +1,8 @@
+.guide { margin-top:22px; padding:19px; border:1px solid var(--border); border-radius:14px; background:var(--surface); }
+.guide h2 { margin:0 0 9px; font:500 21px Georgia,'Times New Roman',serif; }
+.guide p { margin:0 0 10px; color:var(--muted); font-size:11px; line-height:1.7; }
+.guide a { color:#a95635; font-size:11px; text-decoration:none; }
+.guide a span { display:inline-block; margin-left:7px; transition:transform .2s; }
+.guide a:hover span { transform:translateX(4px); }
+.readTime { margin-left:15px; color:var(--muted); font-size:10px; }
+@media (max-width:520px) { .guide { padding:16px; } .guide h2 { font-size:19px; } }

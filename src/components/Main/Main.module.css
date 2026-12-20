@@ -1,0 +1,179 @@
+.section {
+  background-image: url(./imgs/bg.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: clamp(560px, 76vh, 720px);
+  border-radius: 24px;
+}
+.container {
+  margin: 0 auto;
+  padding: clamp(32px, 5vw, 56px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  height: 100%;
+}
+.div {
+  /* Фрейм 14 */
+  width: min(780px, 100%);
+  /* Автолейаут */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: clamp(14px, 2vw, 22px);
+}
+.subtitle {
+  color: rgba(241, 218, 202, 1);
+
+  font-family: 'Inter';
+  font-style: Semi Bold;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 15px;
+  letter-spacing: 1.68px;
+  text-align: left;
+  text-transform: uppercase;
+}
+.title {
+  color: rgba(251, 247, 240, 1);
+
+  font-family: 'Playfair Display';
+  font-style: SemiBold;
+  font-size: clamp(44px, 6vw, 72px);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: 0px;
+  text-align: left;
+}
+.description {
+  color: rgba(237, 229, 216, 1);
+
+  font-family: 'Inter';
+  font-style: Regular;
+  font-size: clamp(15px, 1.6vw, 18px);
+  font-weight: 400;
+  line-height: 1.65;
+  letter-spacing: 0px;
+  text-align: left;
+}
+.search {
+  width: 100%;
+  min-height: 78px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  background-color: var(--surface);
+  border-radius: 14px;
+  color: var(--text);
+}
+
+.searchItem {
+  flex: 1;
+  padding: 0 16px;
+  border-right: 1px solid var(--border);
+}
+
+.searchLabel {
+  margin: 0 0 8px;
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: var(--muted);
+}
+
+.searchInfo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.icon {
+  color: var(--accent);
+}
+
+.dropdown {
+  margin-left: auto;
+}
+
+.searchButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-width: 126px;
+  height: 42px;
+  margin-left: 14px;
+  border: none;
+  border-radius: 10px;
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .section {
+    height: auto;
+    min-height: 620px;
+  }
+
+  .container {
+    min-height: 620px;
+    padding: 36px 30px 30px;
+  }
+
+  .search {
+    flex-wrap: wrap;
+    gap: 10px 0;
+  }
+
+  .searchItem {
+    flex: 1 1 33%;
+  }
+
+  .searchButton {
+    width: 100%;
+    margin: 2px 0 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .section {
+    min-height: 640px;
+    border-radius: 18px;
+  }
+
+  .container {
+    min-height: 640px;
+    padding: 26px 20px 20px;
+  }
+
+  .title {
+    font-size: clamp(38px, 12vw, 48px);
+  }
+
+  .search {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 12px;
+  }
+
+  .searchItem {
+    width: 100%;
+    padding: 8px 4px;
+    border-right: 0;
+    border-bottom: 1px solid #e8e3df;
+  }
+
+  .searchItem:nth-child(3) {
+    border-bottom: 0;
+  }
+
+  .searchLabel {
+    margin-bottom: 4px;
+  }
+}

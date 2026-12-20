@@ -1,0 +1,25 @@
+.filters { padding:16px 18px; border:1px solid var(--border); border-radius:15px; background:var(--surface); }
+.mainFilters { display:flex; align-items:center; flex-wrap:wrap; gap:10px; }
+.filterItem,.amenities { min-height:40px; display:flex; align-items:center; gap:7px; padding:0 11px; border:1px solid var(--border); border-radius:9px; background:var(--surface); font-size:11px; }
+.filterItem>span,.amenities>span { color:var(--muted); white-space:nowrap; }
+.filterItem select { max-width:140px; border:0; outline:0; background:var(--surface); color:var(--text); font-size:11px; font-weight:600; cursor:pointer; }
+.amenitiesMenu { position:relative; }
+.amenitiesMenu summary { list-style:none; cursor:pointer; font-size:11px; font-weight:600; white-space:nowrap; }
+.amenitiesMenu summary::-webkit-details-marker { display:none; }
+.amenitiesMenu summary span { margin-left:4px; color:var(--muted); }
+.dropdown { position:absolute; z-index:10; top:calc(100% + 12px); left:-12px; display:grid; gap:12px; width:180px; padding:13px; border:1px solid var(--border); border-radius:11px; background:var(--surface); box-shadow:0 12px 30px var(--shadow); }
+.dropdown label { display:flex; align-items:center; gap:9px; font-size:12px; cursor:pointer; }
+.dropdown input { accent-color:#a95635; }
+.filterRight { display:flex; align-items:center; gap:15px; margin-left:auto; color:var(--muted); font-size:11px; }
+.filterRight button { border:0; background:transparent; color:#a95635; font-size:11px; cursor:pointer; }
+.activeFilters { display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin-top:14px; padding-top:13px; border-top:1px solid var(--border); }
+.tag { padding:7px 10px; border:0; border-radius:20px; background:var(--surface-soft); color:var(--text); font-size:10px; cursor:pointer; }
+.tag:hover { background:#e8e1d2; }
+.clear { border:0; background:transparent; color:var(--muted); font-size:10px; cursor:pointer; }
+.note { color:var(--muted); font-size:10px; }
+@media (max-width:700px) {
+  .mainFilters { align-items:stretch; flex-direction:column; }
+  .filterItem,.amenities { justify-content:space-between; width:100%; box-sizing:border-box; min-height:43px; }
+  .filterItem select { max-width:60%; }
+  .filterRight { justify-content:space-between; width:100%; margin:5px 0 0; }
+}

@@ -1,0 +1,48 @@
+.itinerary{min-width:0;color:#191813}
+.sectionHeading,.sectionHeading>div{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sectionHeading{margin:0 0 12px}
+.sectionHeading h2,.dayHeading h2{font:600 20px 'Playfair Display',Georgia,serif;margin:0}
+.sectionHeading>div{font-size:10px;color:#77756e}
+.sectionHeading button{border:0;background:transparent;color:#a65332;font:500 11px 'DM Sans',sans-serif;cursor:pointer;padding:0}
+.dayTabs{display:grid;grid-template-columns:repeat(6,1fr);gap:7px}
+.dayTabs button{min-width:0;height:43px;border:1px solid #e5e1d8;border-radius:9px;background:#fff;color:#191813;display:grid;align-content:center;gap:2px;cursor:pointer;font:10px 'DM Sans',sans-serif}
+.dayTabs button span{color:#77756e}
+.dayTabs button b{font-size:11px}
+.dayTabs .activeDay{background:#191813;border-color:#191813;color:#fff}
+.dayTabs .activeDay span{color:#d2cfc5}
+.dayHeading{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:15px 0 13px}
+.dayHeading h2{font-size:18px}
+.dayHeading p{color:#77756e;font-size:10px;margin:4px 0 0}
+.weather{color:#77756e;white-space:nowrap;font-size:10px}
+.activityList{display:grid;gap:10px}
+.timelineRow{display:grid;grid-template-columns:34px minmax(0,1fr);align-items:start;gap:9px}
+.timelineRow>time{color:#77756e;font-size:9px;padding-top:9px}
+.addActivity{min-height:39px;width:100%;border:1px dashed #d9d3c7;border-radius:10px;background:transparent;color:#77756e;font:10px 'DM Sans',sans-serif;cursor:pointer}
+.addActivity:hover{background:#f2efe7;color:#191813}
+.addForm{display:flex;gap:8px;margin:9px 0 0 43px}
+.addForm input{flex:1;min-width:0;border:1px solid #e5e1d8;border-radius:7px;padding:9px;font:11px 'DM Sans',sans-serif;background:white}
+.addForm button{border:0;border-radius:7px;padding:0 15px;background:#191813;color:white;cursor:pointer}
+.dayTotal{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#efede2;border-radius:10px;padding:11px 13px;margin:13px 0;font-size:9px}
+.dayTotal b{font-size:10px}
+.dayTotal span{color:#77756e}
+.dayTotal strong{color:#a65332;font-size:9px}
+.note{border:1px solid #e5e1d8;border-radius:11px;background:white;padding:12px}
+.note>div{display:flex;align-items:center;gap:7px}
+.note>div span{color:#a65332}
+.note b{font-size:10px;font-weight:600}
+.note small{margin-left:auto;color:#77756e;font-size:9px}
+.note p{color:#77756e;font-size:10px;line-height:1.55;margin:8px 0 0}
+@media(max-width:700px){
+.sectionHeading{align-items:flex-start}
+.sectionHeading>div{flex-direction:column;align-items:flex-end;gap:4px}
+.dayTabs{gap:4px}
+.dayTabs button{height:42px;border-radius:7px}
+.dayTabs button span{font-size:8px}
+.dayTabs button b{font-size:9px}
+.dayHeading{align-items:flex-start}
+.dayHeading h2{font-size:17px}
+.weather{font-size:9px}
+.timelineRow{grid-template-columns:30px minmax(0,1fr);gap:5px}
+.dayTotal{flex-wrap:wrap}
+}
+@media print{.addActivity,.addForm{display:none!important}}
